@@ -1,0 +1,199 @@
+<!-- =========================================================
+STEP 1: Add the required HTML5 skeleton
+========================================================= -->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sustainable Engineering</title>
+
+    <!-- A4: Link your stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <!-- =========================================================
+    STEP 2: Build the “top area” (site name + navigation) using simple HTML
+    ========================================================= -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          Sustainable Engineering<span class="dot">.</span>
+        </div>
+
+        <nav class="site-nav" aria-label="Primary">
+          <a href="#features">Features</a>
+          <a href="#featured">Featured</a>
+          <a href="#secondary">More Info</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- =========================================================
+    STEP 3: Hero section + “Get Started button” as a link
+    ========================================================= -->
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-content">
+          <h1 id="hero-title">Engineering a More Sustainable Future</h1>
+
+          <p class="hero-subhead">
+            Practical ideas and tools for designing systems that reduce waste,
+            improve efficiency, and support cleaner energy.
+          </p>
+
+          <p>
+            <a class="btn btn-dark" href="#features">Get Started</a>
+            <a class="btn btn-outline" href="#featured">Learn More</a>
+          </p>
+        </div>
+      </section>
+
+      <!-- =========================================================
+      STEP 4: Features section (3 blocks) + featured content section
+      ========================================================= -->
+      <section id="features" class="features" aria-labelledby="features-title">
+        <div class="container">
+          <!-- (Optional) You can keep your h2; the template styles are aimed at the grid -->
+          <h2 id="features-title" class="section-title">Core Features</h2>
+
+          <div class="features-grid">
+            <div class="feature">
+              <div class="icon">🌿</div>
+              <h3>Sustainable Materials</h3>
+              <p>
+                Learn how material choices can reduce lifecycle emissions and
+                improve long-term durability.
+              </p>
+            </div>
+
+            <div class="feature">
+              <div class="icon">⚡</div>
+              <h3>Energy Efficiency</h3>
+              <p>
+                Use design strategies that lower energy demand while keeping
+                performance high.
+              </p>
+            </div>
+
+            <div class="feature">
+              <div class="icon">⚙️</div>
+              <h3>Systems Thinking</h3>
+              <p>
+                Make better decisions by considering tradeoffs across cost,
+                reliability, and environmental impact.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="featured" class="featured" aria-labelledby="featured-title">
+        <div class="container">
+          <h2 id="featured-title" class="section-title">Featured Content</h2>
+
+          <p class="section-lede">
+            Sustainability isn’t one “perfect” solution—it’s a set of design
+            choices. Engineers often compare options using constraints like cost,
+            efficiency, safety, and environmental impact. This page highlights
+            strategies that can be applied to products, buildings, and
+            infrastructure.
+          </p>
+
+          <!-- The template uses a gray "media" block so you don't need local images -->
+          <div class="media"
+              style="background-image: url('https://images.unsplash.com/photo-1509395176047-4a66953fd231?auto=format&fit=crop&w=1400&q=60'); 
+                background-size: cover; 
+                background-position: center;">
+        </div>
+      </section>
+
+      <!-- =========================================================
+      STEP 5: Two secondary content blocks + CTA section
+      ========================================================= -->
+      <section
+        id="secondary"
+        class="secondary"
+        aria-labelledby="secondary-title"
+      >
+        <div class="container">
+          <h2 id="secondary-title" class="section-title">More Information</h2>
+
+          <div class="secondary-grid">
+            <div class="card">
+              <div class="card-text">
+                <h3>Case Study: Green Buildings</h3>
+                <p>
+                  Green buildings reduce energy use through insulation,
+                  efficient HVAC, and smart monitoring—often cutting operating
+                  costs over time.
+                </p>
+                <a class="btn btn-outline" href="#">Read More</a>
+              </div>
+              <div class="card-image img-a"></div>
+            </div>
+
+            <div class="card">
+              <div class="card-text">
+                <h3>The Future of Infrastructure</h3>
+                <p>
+                  Smart grids, energy storage, and electrification are reshaping
+                  how cities move power and resources more reliably.
+                </p>
+                <a class="btn btn-outline" href="#">Read More</a>
+              </div>
+              <div class="card-image img-b"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta">
+        <div class="container cta-inner">
+          <h2>Heard enough?</h2>
+          <p>
+            Explore more examples and start building your own sustainability
+            toolkit.
+          </p>
+          <p>
+            <a id="contact" class="btn btn-dark" href="mailto:example@email.com"
+              >Learn More</a
+            >
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+    STEP 6: Footer
+    ========================================================= -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-left">
+          <p>© 2026 Sustainable Engineering</p>
+          <p>
+            <a href="https://www.w3.org/WAI/" target="_blank" rel="noopener"
+              >Accessibility Resources</a
+            >
+          </p>
+        </div>
+
+        <div class="footer-cols">
+          <div class="footer-col">
+            <h4>Explore</h4>
+            <a href="#hero-title">Back to top</a>
+            <a href="#featured">Featured</a>
+          </div>
+
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <a href="mailto:example@email.com">Email</a>
+            <a href="#contact">Learn More</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
